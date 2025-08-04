@@ -137,8 +137,8 @@ class ExercisesPage extends StatelessWidget {
 1. Asseyez-vous jambes tendues
 2. Pointez les orteils vers l'avant
 3. 10 répétitions''',
-      imagePath: 'assets/exercises/pied_flexion.jpg',
-      detailImagePath: 'assets/exercises/pied_flexion_detail.jpg',
+      imagePath: 'assets/flexionPlantaire.png',
+      detailImagePath: 'assets/flexionPlantaire.png',
     ),
     Exercise(
       id: '11',
@@ -149,8 +149,8 @@ class ExercisesPage extends StatelessWidget {
 1. Pied levé légèrement du sol
 2. Rotation horaire et anti-horaire
 3. 3 séries de 10 rotations''',
-      imagePath: 'assets/exercises/pied_rotation.jpg',
-      detailImagePath: 'assets/exercises/pied_rotation_detail.jpg',
+      imagePath: 'assets/rotationCheville.png',
+      detailImagePath: 'assets/rotationCheville.png',
     ),
     Exercise(
       id: '12',
@@ -161,8 +161,8 @@ class ExercisesPage extends StatelessWidget {
 1. Debout, tenir un support
 2. Lever alternativement les talons
 3. 3 séries de 15 répétitions''',
-      imagePath: 'assets/exercises/pied_marche.jpg',
-      detailImagePath: 'assets/exercises/pied_marche_detail.jpg',
+      imagePath: 'assets/marcheSurPlace.png',
+      detailImagePath: 'assets/marcheSurPlace.png',
     ),
     Exercise(
       id: '13',
@@ -173,8 +173,8 @@ class ExercisesPage extends StatelessWidget {
 1. Tirez doucement sur chaque orteil
 2. Maintenez 10 secondes
 3. Répétez 3 fois''',
-      imagePath: 'assets/exercises/pied_etirement.jpg',
-      detailImagePath: 'assets/exercises/pied_etirement_detail.jpg',
+      imagePath: 'assets/etirementDesOrteils.png',
+      detailImagePath: 'assets/etirementDesOrteils.png',
     ),
     Exercise(
       id: '14',
@@ -185,8 +185,8 @@ class ExercisesPage extends StatelessWidget {
 1. Tenez-vous sur un pied
 2. Maintenez 30 secondes
 3. Changez de pied''',
-      imagePath: 'assets/exercises/pied_equilibre.jpg',
-      detailImagePath: 'assets/exercises/pied_equilibre_detail.jpg',
+      imagePath: 'assets/equilibreUnipodal.png',
+      detailImagePath: 'assets/equilibreUnipodal.png',
     ),
     Exercise(
       id: '15',
@@ -197,8 +197,8 @@ class ExercisesPage extends StatelessWidget {
 1. Fixez un élastique autour du pied
 2. Résistance en flexion/extension
 3. 3 séries de 12 répétitions''',
-      imagePath: 'assets/exercises/pied_elastique.jpg',
-      detailImagePath: 'assets/exercises/pied_elastique_detail.jpg',
+      imagePath: 'assets/resistanceElastique.png',
+      detailImagePath: 'assets/resistanceElastique.png',
     ),
     Exercise(
       id: '16',
@@ -209,8 +209,8 @@ class ExercisesPage extends StatelessWidget {
 1. Tracez des cercles avec le pied
 2. 10 rotations dans chaque sens
 3. 3 séries''',
-      imagePath: 'assets/exercises/pied_cercle.jpg',
-      detailImagePath: 'assets/exercises/pied_cercle_detail.jpg',
+      imagePath: 'assets/mouvementCirculaire.png',
+      detailImagePath: 'assets/mouvementCirculaire.png',
     ),
     Exercise(
       id: '17',
@@ -221,8 +221,8 @@ class ExercisesPage extends StatelessWidget {
 1. Debout, levez les talons
 2. Maintenez 5 secondes
 3. 15 répétitions''',
-      imagePath: 'assets/exercises/pied_talon.jpg',
-      detailImagePath: 'assets/exercises/pied_talon_detail.jpg',
+      imagePath: 'assets/soulevemntDeTalon.png',
+      detailImagePath: 'assets/soulevemntDeTalon.png',
     ),
     Exercise(
       id: '18',
@@ -233,8 +233,8 @@ class ExercisesPage extends StatelessWidget {
 1. Marchez sur différents textures
 2. 5 minutes par jour
 3. Augmentez progressivement''',
-      imagePath: 'assets/exercises/pied_textures.jpg',
-      detailImagePath: 'assets/exercises/pied_textures_detail.jpg',
+      imagePath: 'assets/marcheSurSurface.png',
+      detailImagePath: 'assets/marcheSurSurface.png',
     ),
 
     // =============== PROTHÈSE (REF-003) - 9 exercices ===============
